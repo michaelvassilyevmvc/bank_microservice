@@ -18,6 +18,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bank.Transaction.Api", "src
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bank.Balance.Api", "src\Bank.Balance\Bank.Balance.Api\Bank.Balance.Api.csproj", "{1B9BF529-6946-4D52-817C-7978624D8F1F}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bank.Transfer.Api", "src\Bank.Transfer\Bank.Transfer.Api\Bank.Transfer.Api.csproj", "{30FA5029-9F66-44B4-B9BA-664D6F1679A1}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -32,6 +34,7 @@ Global
 		{5DFAEF45-82DE-47DD-815A-102B1FD71C8C} = {6990EFCF-607E-4DE3-9955-2EF967CEF43E}
 		{2F370978-45C9-4A3D-AFC5-BDB3789774CA} = {389D249B-AC55-496B-90B5-C82B73FA6B60}
 		{1B9BF529-6946-4D52-817C-7978624D8F1F} = {3031E921-BA47-49D5-96ED-10563E83DFF0}
+		{30FA5029-9F66-44B4-B9BA-664D6F1679A1} = {8B5F5FE1-57ED-40CF-BF86-BE1C4F4934D3}
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
 		{5DFAEF45-82DE-47DD-815A-102B1FD71C8C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
@@ -46,5 +49,9 @@ Global
 		{1B9BF529-6946-4D52-817C-7978624D8F1F}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{1B9BF529-6946-4D52-817C-7978624D8F1F}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{1B9BF529-6946-4D52-817C-7978624D8F1F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{30FA5029-9F66-44B4-B9BA-664D6F1679A1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{30FA5029-9F66-44B4-B9BA-664D6F1679A1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{30FA5029-9F66-44B4-B9BA-664D6F1679A1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{30FA5029-9F66-44B4-B9BA-664D6F1679A1}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
