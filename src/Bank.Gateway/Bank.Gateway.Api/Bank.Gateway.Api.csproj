@@ -4,6 +4,7 @@
         <TargetFramework>net8.0</TargetFramework>
         <Nullable>enable</Nullable>
         <ImplicitUsings>enable</ImplicitUsings>
+        <UserSecretsId>f627c7dd-ef71-4003-a697-8f95ebe31af8</UserSecretsId>
     </PropertyGroup>
 
     <ItemGroup>
@@ -14,7 +15,6 @@
     <ItemGroup>
       <Folder Include="Application\External\" />
       <Folder Include="Application\Features\" />
-      <Folder Include="Domain\Constants\" />
       <Folder Include="Domain\Entities\" />
       <Folder Include="External\" />
     </ItemGroup>
